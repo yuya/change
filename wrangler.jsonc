@@ -1,0 +1,9 @@
+{
+  "name": "change",
+  "compatibility_date": "2026-12-01",
+  // ビルド済みのファイルが public/ にコミットされているので、ここをそのまま配信する
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
